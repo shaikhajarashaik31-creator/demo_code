@@ -1,1 +1,2 @@
-print("hello fnds....,nice to meet you")
+print("hello fnds....")
+print("nice to meet you")
